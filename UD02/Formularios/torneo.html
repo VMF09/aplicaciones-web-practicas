@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscripción al torneo de videojuegos</title>
+  <style>
+    body {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+      color: #172b45;
+      background: #f3f7f6;
+    }
+
+    fieldset {
+      padding: 24px;
+      border: 1px solid #cbd9d7;
+      border-radius: 12px;
+      background: white;
+    }
+
+    legend {
+      padding: 0 8px;
+      font-size: 1.4rem;
+      font-weight: bold;
+    }
+
+    label {
+      display: block;
+      margin: 16px 0 6px;
+      font-weight: 600;
+    }
+
+    input,
+    select,
+    textarea {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #aebdbe;
+      border-radius: 7px;
+      font: inherit;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: 2px solid #2563d9;
+      border-color: #2563d9;
+    }
+
+    .opciones label,
+    .extras label {
+      display: inline-block;
+      margin: 8px 14px 8px 0;
+      font-weight: normal;
+    }
+
+    .opciones input,
+    .extras input {
+      width: auto;
+      margin-right: 5px;
+    }
+
+    button {
+      margin: 18px 8px 0 0;
+      padding: 10px 18px;
+      border: 0;
+      border-radius: 7px;
+      color: white;
+      background: #2563d9;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1749a8;
+    }
+
+    button:focus {
+      outline: 3px solid #8bb5ff;
+      outline-offset: 2px;
+    }
+
+    button[type="reset"] {
+      color: #172b45;
+      background: #e2e8f0;
+    }
+
+    button[type="reset"]:hover {
+      background: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Inscripción al torneo de videojuegos</h1>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Datos personales</legend>
+
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" required>
+
+      <label for="contrasena">Contraseña (mínimo 8 caracteres):</label>
+      <input type="password" id="contrasena" name="contrasena" minlength="8">
+
+      <label for="nacimiento">Fecha de nacimiento:</label>
+      <input type="date" id="nacimiento" name="nacimiento">
+    </fieldset>
+
+    <label for="juego">Elige tu juego:</label>
+    <select id="juego" name="juego">
+      <option value="">Selecciona un juego</option>
+      <option value="valorant">Valorant</option>
+      <option value="minecraft">CS:GO</option>
+      <option value="fortnite">Fortnite</option>
+      <option value="rocket-league">Apex Legends</option>
+    </select>
+
+    <p>Plataforma:</p>
+    <div class="opciones">
+      <label><input type="radio" name="plataforma" value="pc"> PC</label>
+      <label><input type="radio" name="plataforma" value="playstation"> PlayStation</label>
+      <label><input type="radio" name="plataforma" value="xbox"> Xbox</label>
+      <label><input type="radio" name="plataforma" value="switch"> Switch</label>
+    </div>
+
+    <p>Extras:</p>
+    <div class="extras">
+      <label><input type="checkbox" name="extras" value="novedades"> Recibir novedades</label>
+      <label><input type="checkbox" name="extras" value="adaptador"> Necesito adaptador</label>
+      <label><input type="checkbox" name="extras" value="equipo"> Busco equipo</label>
+    </div>
+
+    <label for="motivo">¿Por qué quieres participar?</label>
+    <textarea id="motivo" name="motivo" rows="5"
+      placeholder="Cuéntanos por qué quieres participar"></textarea>
+
+    <button type="submit">Enviar</button>
+    <button type="reset">Borrar</button>
+  </form>
+</body>
+</html>
