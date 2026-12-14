@@ -88,7 +88,7 @@ sudo nano /etc/netplan/50-cloud-init.yaml
 sudo netplan apply
 systemctl is-active ssh
 systemctl is-enabled ssh
-ssh vmf@192.168.56.10
+ssh vbox_vmf@192.168.56.10
 ```
 
 "active" es lo que describe el estado actual, "enabled" nos indica que systemd lo arrancará automáticamente.  Si OpenSSH Server no se instaló, debemos utilizar sudo apt update y sudo apt install openssh-server.
